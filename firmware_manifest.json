@@ -1,5 +1,5 @@
 {
-  "versionName": "v1.0.0",
-  "releaseNotes": "Latest stable SmartEDU firmware.",
+  "versionName": "v1.0.1",
+  "releaseNotes": "Synced Overall Avg (drive-only) and Range priority with SmartEDU app.",
   "downloadUrl": "https://raw.githubusercontent.com/usman41004-cyber/SmartEDU-Firmware/main/firmware_cultus.bin"
 }
