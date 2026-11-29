@@ -1,6 +1,6 @@
 {
   "versionCode": 3,
   "versionName": "1.0.3",
-  "releaseNotes": "SmartEDU themes, toggles & cockpit animations.",
-  "downloadUrl": "https://github.com/usman41004-cyber/SmartEDU-Firmware/releases/download/apk-v1.0.1/SmartEDU-v1.0.1.apk"
+  "releaseNotes": "Background BLE persistence, OTA stability fixes, L/100km toggle & Overall/Accumulated Avg updates.",
+  "downloadUrl": "https://github.com/usman41004-cyber/SmartEDU-Firmware/releases/download/App-v1.0.3/SmartEDU-release-v1.0.3.apk"
 }
