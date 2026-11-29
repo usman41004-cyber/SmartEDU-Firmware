@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
+  "versionCode": 4,
+  "versionName": "1.0.4",
   "releaseNotes": "Background BLE persistence, OTA stability fixes, L/100km toggle & Overall/Accumulated Avg updates.",
   "downloadUrl": "https://github.com/usman41004-cyber/SmartEDU-Firmware/releases/latest/download/SmartEDU.apk"
 }
