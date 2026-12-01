@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.6",
-  "releaseNotes": "Silent 1-tap in-app Bug Reporting with EDU serial & car model tagging.",
+  "versionCode": 7,
+  "versionName": "1.0.7",
+  "releaseNotes": "Verified silent Bug Reporting with clean 'Report Submitted' confirmation.",
   "downloadUrl": "https://github.com/usman41004-cyber/SmartEDU-Firmware/releases/latest/download/SmartEDU.apk"
 }
