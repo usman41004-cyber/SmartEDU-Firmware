@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "releaseNotes": "Background BLE persistence, OTA stability fixes, L/100km toggle & Overall/Accumulated Avg updates.",
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "releaseNotes": "Added Report a Bug section in Settings with EDU serial & car model tagging.",
   "downloadUrl": "https://github.com/usman41004-cyber/SmartEDU-Firmware/releases/latest/download/SmartEDU.apk"
 }
