@@ -1,5 +1,10 @@
 {
-  "versionName": "v1.0.3",
-  "releaseNotes": "Various small bugs fixed.",
-  "downloadUrl": "https://raw.githubusercontent.com/usman41004-cyber/SmartEDU-Firmware/main/firmware_cultus.bin"
+    "versionName": "v1.0.4",
+    "releaseNotes": "Various small bugs fixed.",
+    "downloadUrl": "https://raw.githubusercontent.com/usman41004-cyber/SmartEDU-Firmware/main/firmware_cultus.bin",
+    "board": "ESP32-C3",
+    "pin_map": "C3_INJ2345",
+    "size": 0,
+    "sha256": "NEW_BIN_SHA256",
+    "md5": "NEW_BIN_MD5"
 }
